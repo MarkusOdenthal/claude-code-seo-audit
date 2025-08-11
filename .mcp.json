@@ -1,0 +1,25 @@
+{
+    "mcpServers": {
+        "dataforseo": {
+            "command": "node",
+            "args": [
+                "/Users/markusodenthal/local-mcp-server/mcp-dataforseo/build/index.js"
+            ],
+            "env": {
+                "DATAFORSEO_USERNAME": "...",
+                "DATAFORSEO_PASSWORD": "...",
+                "ENABLED_MODULES": "DATAFORSEO_LABS,KEYWORDS_DATA,SERP"
+            }
+        },
+        "firecrawl-mcp": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "firecrawl-mcp"
+            ],
+            "env": {
+                "FIRECRAWL_API_KEY": "fc-..."
+            }
+        }
+    }
+}
